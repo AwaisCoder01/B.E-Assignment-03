@@ -1,0 +1,32 @@
+### =========================
+### SIGNUP USER
+### =========================
+POST http://localhost:8500/api/users/signup
+Content-Type: application/json
+
+{
+  "name": "Awais",
+  "email": "awais656@gmail.com",
+  "password": "123456"
+}
+
+### =========================
+### LOGIN USER
+### =========================
+POST http://localhost:8500/api/users/login
+Content-Type: application/json
+
+{
+  "email": "awais656@gmail.com",
+  "password": "123456"
+}
+
+### =========================
+### SEARCH USERS (req.query)
+### =========================
+GET http://localhost:8500/api/users/search?name=awais
+
+### =========================
+### GET SINGLE USER
+### =========================
+GET http://localhost:8500/api/users/single-user/REPLACE_WITH_USER_ID
